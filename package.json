@@ -1,0 +1,28 @@
+{
+  "name": "shadowmesh-honeypot",
+  "version": "1.0.0",
+  "description": "Complete modular honeypot-based cybersecurity system",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "test": "node test.js",
+    "cleanup-ports": "node cleanup-ports.js",
+    "force-start": "node cleanup-ports.js && node index.js"
+  },
+  "dependencies": {
+    "firebase-admin": "^11.11.1",
+    "mysql2": "^3.6.5",
+    "node-fetch": "^3.3.2",
+    "node-telegram-bot-api": "^0.64.0",
+    "ssh2": "^1.15.0",
+    "uuid": "^9.0.1"
+  },
+  "type": "module",
+  "keywords": [
+    "honeypot",
+    "cybersecurity",
+    "threat-detection"
+  ],
+  "author": "ShadowMesh Security Team",
+  "license": "MIT"
+}

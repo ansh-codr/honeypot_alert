@@ -1,0 +1,232 @@
+{
+  "communities": {
+    "0": [
+      "entry_point",
+      "firebase_project_prereq",
+      "firestore_logging",
+      "ftp_honeypot",
+      "ftp_module",
+      "gemini_api_key_prereq",
+      "gemini_module",
+      "general_honeypots",
+      "general_module",
+      "honeypot_services",
+      "monitoring_dashboard",
+      "mysql_honeypot",
+      "mysql_module",
+      "nodejs_prereq",
+      "security_considerations",
+      "shadowmesh_system",
+      "ssh_honeypot",
+      "ssh_module",
+      "telegram_bot_prereq",
+      "telegram_module",
+      "test_suite",
+      "testing_guidance",
+      "troubleshooting"
+    ],
+    "1": [
+      "firebase_firebaselogger_getattemptcount",
+      "firebase_firebaselogger_savelog",
+      "firebase_firebaselogger_updateattacktype",
+      "gemini_localthreatanalyzer_classifythreat",
+      "generalhoneypot_generalhoneypot_logfinaldata",
+      "honeypot_sshhoneypot_handleauthentication",
+      "honeypot_sshhoneypot_logactivity",
+      "mysqlhoneypot_mysqlhoneypot",
+      "mysqlhoneypot_mysqlhoneypot_constructor",
+      "mysqlhoneypot_mysqlhoneypot_handleclientdata",
+      "mysqlhoneypot_mysqlhoneypot_handlelogin",
+      "mysqlhoneypot_mysqlhoneypot_handlequery",
+      "mysqlhoneypot_mysqlhoneypot_issqlinjectionattempt",
+      "mysqlhoneypot_mysqlhoneypot_lograwdata",
+      "mysqlhoneypot_mysqlhoneypot_parseloginattempt",
+      "mysqlhoneypot_mysqlhoneypot_sendfakeresultset",
+      "mysqlhoneypot_mysqlhoneypot_sendhandshake",
+      "mysqlhoneypot_mysqlhoneypot_sendokpacket",
+      "mysqlhoneypot_mysqlhoneypot_sendresultsetpackets",
+      "mysqlhoneypot_mysqlhoneypot_start",
+      "shadow_mesh_mysqlhoneypot_js"
+    ],
+    "2": [
+      "generalhoneypot_generalhoneypot",
+      "generalhoneypot_generalhoneypot_constructor",
+      "generalhoneypot_generalhoneypot_handleportdata",
+      "generalhoneypot_generalhoneypot_parsehttp",
+      "generalhoneypot_generalhoneypot_parsehttps",
+      "generalhoneypot_generalhoneypot_parsesmb",
+      "generalhoneypot_generalhoneypot_parsetelnet",
+      "generalhoneypot_generalhoneypot_sendhttpresponse",
+      "generalhoneypot_generalhoneypot_sendhttpsresponse",
+      "generalhoneypot_generalhoneypot_sendinitialresponse",
+      "generalhoneypot_generalhoneypot_sendsmbresponse",
+      "generalhoneypot_generalhoneypot_sendtelnetresponse",
+      "generalhoneypot_generalhoneypot_start",
+      "generalhoneypot_generalhoneypot_startportlistener",
+      "generalhoneypot_generalhoneypot_stop",
+      "shadow_mesh_generalhoneypot_js"
+    ],
+    "3": [
+      "ftphoneypot_ftphoneypot",
+      "ftphoneypot_ftphoneypot_constructor",
+      "ftphoneypot_ftphoneypot_handleftpcommand",
+      "ftphoneypot_ftphoneypot_handlelogin",
+      "ftphoneypot_ftphoneypot_logcommand",
+      "ftphoneypot_ftphoneypot_start",
+      "shadow_mesh_ftphoneypot_js",
+      "shadow_mesh_telegram_js",
+      "telegram_telegramalerter",
+      "telegram_telegramalerter_constructor",
+      "telegram_telegramalerter_formatalert",
+      "telegram_telegramalerter_getrisklevel",
+      "telegram_telegramalerter_processqueue",
+      "telegram_telegramalerter_sendalert",
+      "telegram_telegramalerter_shouldalert"
+    ],
+    "4": [
+      "cleanup_ports_cleanupports",
+      "index_shadowmesh",
+      "index_shadowmesh_constructor",
+      "index_shadowmesh_getstatus",
+      "index_shadowmesh_start",
+      "index_shadowmesh_stop",
+      "portmanager_portmanager",
+      "portmanager_portmanager_checkportsinuse",
+      "portmanager_portmanager_constructor",
+      "portmanager_portmanager_ensureportsavailable",
+      "portmanager_portmanager_isportinuse",
+      "portmanager_portmanager_killprocessesonports",
+      "shadow_mesh_cleanup_ports_js",
+      "shadow_mesh_index_js",
+      "shadow_mesh_portmanager_js"
+    ],
+    "5": [
+      "shadow_mesh_test_js",
+      "test_shadowmeshtester",
+      "test_shadowmeshtester_constructor",
+      "test_shadowmeshtester_delay",
+      "test_shadowmeshtester_printresults",
+      "test_shadowmeshtester_runalltests",
+      "test_shadowmeshtester_testftpconnection",
+      "test_shadowmeshtester_testhttpconnection",
+      "test_shadowmeshtester_testmysqlconnection",
+      "test_shadowmeshtester_testsshhoneypot",
+      "test_shadowmeshtester_testtelnetconnection"
+    ],
+    "6": [
+      "honeypot_sshhoneypot",
+      "honeypot_sshhoneypot_constructor",
+      "honeypot_sshhoneypot_generatefakeresponse",
+      "honeypot_sshhoneypot_generatehostkey",
+      "honeypot_sshhoneypot_handlesession",
+      "honeypot_sshhoneypot_handlesuccessfullogin",
+      "honeypot_sshhoneypot_start",
+      "shadow_mesh_honeypot_js"
+    ],
+    "7": [
+      "advanced_analytics",
+      "ai_classes",
+      "ai_threat_classification",
+      "alert_triggers",
+      "firebase_firestore",
+      "telegram_alerts"
+    ],
+    "8": [
+      "attempt_counting",
+      "logging",
+      "logging_format",
+      "pattern_recognition",
+      "security_features",
+      "session_tracking"
+    ],
+    "9": [
+      "gemini_localthreatanalyzer",
+      "gemini_localthreatanalyzer_constructor",
+      "gemini_localthreatanalyzer_fallbackclassification",
+      "shadow_mesh_gemini_js"
+    ],
+    "10": [
+      "firebase_firebaselogger",
+      "firebase_firebaselogger_constructor",
+      "firebase_firebaselogger_initializefirebase",
+      "shadow_mesh_firebase_js"
+    ]
+  },
+  "cohesion": {},
+  "god_nodes": [
+    {
+      "id": "generalhoneypot_generalhoneypot",
+      "label": "GeneralHoneypot",
+      "degree": 16
+    },
+    {
+      "id": "mysqlhoneypot_mysqlhoneypot",
+      "label": "MySQLHoneypot",
+      "degree": 13
+    },
+    {
+      "id": "test_shadowmeshtester",
+      "label": "ShadowMeshTester",
+      "degree": 10
+    },
+    {
+      "id": "honeypot_sshhoneypot",
+      "label": "SSHHoneypot",
+      "degree": 9
+    },
+    {
+      "id": "telegram_telegramalerter",
+      "label": "TelegramAlerter",
+      "degree": 7
+    },
+    {
+      "id": "ftphoneypot_ftphoneypot",
+      "label": "FTPHoneypot",
+      "degree": 6
+    },
+    {
+      "id": "portmanager_portmanager",
+      "label": "PortManager",
+      "degree": 6
+    },
+    {
+      "id": "firebase_firebaselogger",
+      "label": "FirebaseLogger",
+      "degree": 6
+    },
+    {
+      "id": "index_shadowmesh",
+      "label": "ShadowMesh",
+      "degree": 5
+    },
+    {
+      "id": "gemini_localthreatanalyzer",
+      "label": "LocalThreatAnalyzer",
+      "degree": 4
+    }
+  ],
+  "surprises": [
+    {
+      "source": "ShadowMesh Honeypot System",
+      "target": "Advanced Analytics",
+      "source_files": [
+        "",
+        ""
+      ],
+      "confidence": "EXTRACTED",
+      "relation": "includes",
+      "note": "Bridges community 0 \u2192 community 7"
+    },
+    {
+      "source": "ShadowMesh Honeypot System",
+      "target": "Security Features",
+      "source_files": [
+        "",
+        ""
+      ],
+      "confidence": "EXTRACTED",
+      "relation": "includes",
+      "note": "Bridges community 0 \u2192 community 8"
+    }
+  ]
+}

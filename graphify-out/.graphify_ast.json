@@ -1,0 +1,2541 @@
+{
+  "nodes": [
+    {
+      "id": "shadow_mesh_telegram_js",
+      "label": "telegram.js",
+      "file_type": "code",
+      "source_file": "shadow_MESH/telegram.js",
+      "source_location": "L1"
+    },
+    {
+      "id": "telegram_telegramalerter",
+      "label": "TelegramAlerter",
+      "file_type": "code",
+      "source_file": "shadow_MESH/telegram.js",
+      "source_location": "L3"
+    },
+    {
+      "id": "telegram_telegramalerter_constructor",
+      "label": ".constructor()",
+      "file_type": "code",
+      "source_file": "shadow_MESH/telegram.js",
+      "source_location": "L4"
+    },
+    {
+      "id": "telegram_telegramalerter_sendalert",
+      "label": ".sendAlert()",
+      "file_type": "code",
+      "source_file": "shadow_MESH/telegram.js",
+      "source_location": "L14"
+    },
+    {
+      "id": "telegram_telegramalerter_formatalert",
+      "label": ".formatAlert()",
+      "file_type": "code",
+      "source_file": "shadow_MESH/telegram.js",
+      "source_location": "L44"
+    },
+    {
+      "id": "telegram_telegramalerter_getrisklevel",
+      "label": ".getRiskLevel()",
+      "file_type": "code",
+      "source_file": "shadow_MESH/telegram.js",
+      "source_location": "L65"
+    },
+    {
+      "id": "telegram_telegramalerter_processqueue",
+      "label": ".processQueue()",
+      "file_type": "code",
+      "source_file": "shadow_MESH/telegram.js",
+      "source_location": "L73"
+    },
+    {
+      "id": "telegram_telegramalerter_shouldalert",
+      "label": ".shouldAlert()",
+      "file_type": "code",
+      "source_file": "shadow_MESH/telegram.js",
+      "source_location": "L93"
+    },
+    {
+      "id": "shadow_mesh_test_js",
+      "label": "test.js",
+      "file_type": "code",
+      "source_file": "shadow_MESH/test.js",
+      "source_location": "L1"
+    },
+    {
+      "id": "test_shadowmeshtester",
+      "label": "ShadowMeshTester",
+      "file_type": "code",
+      "source_file": "shadow_MESH/test.js",
+      "source_location": "L5"
+    },
+    {
+      "id": "test_shadowmeshtester_constructor",
+      "label": ".constructor()",
+      "file_type": "code",
+      "source_file": "shadow_MESH/test.js",
+      "source_location": "L6"
+    },
+    {
+      "id": "test_shadowmeshtester_runalltests",
+      "label": ".runAllTests()",
+      "file_type": "code",
+      "source_file": "shadow_MESH/test.js",
+      "source_location": "L10"
+    },
+    {
+      "id": "test_shadowmeshtester_testsshhoneypot",
+      "label": ".testSSHHoneypot()",
+      "file_type": "code",
+      "source_file": "shadow_MESH/test.js",
+      "source_location": "L29"
+    },
+    {
+      "id": "test_shadowmeshtester_testftpconnection",
+      "label": ".testFTPConnection()",
+      "file_type": "code",
+      "source_file": "shadow_MESH/test.js",
+      "source_location": "L86"
+    },
+    {
+      "id": "test_shadowmeshtester_testmysqlconnection",
+      "label": ".testMySQLConnection()",
+      "file_type": "code",
+      "source_file": "shadow_MESH/test.js",
+      "source_location": "L130"
+    },
+    {
+      "id": "test_shadowmeshtester_testhttpconnection",
+      "label": ".testHTTPConnection()",
+      "file_type": "code",
+      "source_file": "shadow_MESH/test.js",
+      "source_location": "L170"
+    },
+    {
+      "id": "test_shadowmeshtester_testtelnetconnection",
+      "label": ".testTelnetConnection()",
+      "file_type": "code",
+      "source_file": "shadow_MESH/test.js",
+      "source_location": "L212"
+    },
+    {
+      "id": "test_shadowmeshtester_printresults",
+      "label": ".printResults()",
+      "file_type": "code",
+      "source_file": "shadow_MESH/test.js",
+      "source_location": "L253"
+    },
+    {
+      "id": "test_shadowmeshtester_delay",
+      "label": ".delay()",
+      "file_type": "code",
+      "source_file": "shadow_MESH/test.js",
+      "source_location": "L281"
+    },
+    {
+      "id": "shadow_mesh_gemini_js",
+      "label": "gemini.js",
+      "file_type": "code",
+      "source_file": "shadow_MESH/gemini.js",
+      "source_location": "L1"
+    },
+    {
+      "id": "gemini_localthreatanalyzer",
+      "label": "LocalThreatAnalyzer",
+      "file_type": "code",
+      "source_file": "shadow_MESH/gemini.js",
+      "source_location": "L2"
+    },
+    {
+      "id": "gemini_localthreatanalyzer_constructor",
+      "label": ".constructor()",
+      "file_type": "code",
+      "source_file": "shadow_MESH/gemini.js",
+      "source_location": "L3"
+    },
+    {
+      "id": "gemini_localthreatanalyzer_classifythreat",
+      "label": ".classifyThreat()",
+      "file_type": "code",
+      "source_file": "shadow_MESH/gemini.js",
+      "source_location": "L7"
+    },
+    {
+      "id": "gemini_localthreatanalyzer_fallbackclassification",
+      "label": ".fallbackClassification()",
+      "file_type": "code",
+      "source_file": "shadow_MESH/gemini.js",
+      "source_location": "L11"
+    },
+    {
+      "id": "shadow_mesh_cleanup_ports_js",
+      "label": "cleanup-ports.js",
+      "file_type": "code",
+      "source_file": "shadow_MESH/cleanup-ports.js",
+      "source_location": "L1"
+    },
+    {
+      "id": "cleanup_ports_cleanupports",
+      "label": "cleanupPorts()",
+      "file_type": "code",
+      "source_file": "shadow_MESH/cleanup-ports.js",
+      "source_location": "L5"
+    },
+    {
+      "id": "shadow_mesh_ftphoneypot_js",
+      "label": "ftpHoneypot.js",
+      "file_type": "code",
+      "source_file": "shadow_MESH/ftpHoneypot.js",
+      "source_location": "L1"
+    },
+    {
+      "id": "ftphoneypot_ftphoneypot",
+      "label": "FTPHoneypot",
+      "file_type": "code",
+      "source_file": "shadow_MESH/ftpHoneypot.js",
+      "source_location": "L7"
+    },
+    {
+      "id": "ftphoneypot_ftphoneypot_constructor",
+      "label": ".constructor()",
+      "file_type": "code",
+      "source_file": "shadow_MESH/ftpHoneypot.js",
+      "source_location": "L8"
+    },
+    {
+      "id": "ftphoneypot_ftphoneypot_start",
+      "label": ".start()",
+      "file_type": "code",
+      "source_file": "shadow_MESH/ftpHoneypot.js",
+      "source_location": "L15"
+    },
+    {
+      "id": "ftphoneypot_ftphoneypot_handleftpcommand",
+      "label": ".handleFTPCommand()",
+      "file_type": "code",
+      "source_file": "shadow_MESH/ftpHoneypot.js",
+      "source_location": "L75"
+    },
+    {
+      "id": "ftphoneypot_ftphoneypot_handlelogin",
+      "label": ".handleLogin()",
+      "file_type": "code",
+      "source_file": "shadow_MESH/ftpHoneypot.js",
+      "source_location": "L190"
+    },
+    {
+      "id": "ftphoneypot_ftphoneypot_logcommand",
+      "label": ".logCommand()",
+      "file_type": "code",
+      "source_file": "shadow_MESH/ftpHoneypot.js",
+      "source_location": "L219"
+    },
+    {
+      "id": "shadow_mesh_mysqlhoneypot_js",
+      "label": "mysqlHoneypot.js",
+      "file_type": "code",
+      "source_file": "shadow_MESH/mysqlHoneypot.js",
+      "source_location": "L1"
+    },
+    {
+      "id": "mysqlhoneypot_mysqlhoneypot",
+      "label": "MySQLHoneypot",
+      "file_type": "code",
+      "source_file": "shadow_MESH/mysqlHoneypot.js",
+      "source_location": "L7"
+    },
+    {
+      "id": "mysqlhoneypot_mysqlhoneypot_constructor",
+      "label": ".constructor()",
+      "file_type": "code",
+      "source_file": "shadow_MESH/mysqlHoneypot.js",
+      "source_location": "L8"
+    },
+    {
+      "id": "mysqlhoneypot_mysqlhoneypot_start",
+      "label": ".start()",
+      "file_type": "code",
+      "source_file": "shadow_MESH/mysqlHoneypot.js",
+      "source_location": "L14"
+    },
+    {
+      "id": "mysqlhoneypot_mysqlhoneypot_sendhandshake",
+      "label": ".sendHandshake()",
+      "file_type": "code",
+      "source_file": "shadow_MESH/mysqlHoneypot.js",
+      "source_location": "L52"
+    },
+    {
+      "id": "mysqlhoneypot_mysqlhoneypot_handleclientdata",
+      "label": ".handleClientData()",
+      "file_type": "code",
+      "source_file": "shadow_MESH/mysqlHoneypot.js",
+      "source_location": "L89"
+    },
+    {
+      "id": "mysqlhoneypot_mysqlhoneypot_parseloginattempt",
+      "label": ".parseLoginAttempt()",
+      "file_type": "code",
+      "source_file": "shadow_MESH/mysqlHoneypot.js",
+      "source_location": "L121"
+    },
+    {
+      "id": "mysqlhoneypot_mysqlhoneypot_handlelogin",
+      "label": ".handleLogin()",
+      "file_type": "code",
+      "source_file": "shadow_MESH/mysqlHoneypot.js",
+      "source_location": "L150"
+    },
+    {
+      "id": "mysqlhoneypot_mysqlhoneypot_handlequery",
+      "label": ".handleQuery()",
+      "file_type": "code",
+      "source_file": "shadow_MESH/mysqlHoneypot.js",
+      "source_location": "L184"
+    },
+    {
+      "id": "mysqlhoneypot_mysqlhoneypot_lograwdata",
+      "label": ".logRawData()",
+      "file_type": "code",
+      "source_file": "shadow_MESH/mysqlHoneypot.js",
+      "source_location": "L214"
+    },
+    {
+      "id": "mysqlhoneypot_mysqlhoneypot_sendokpacket",
+      "label": ".sendOKPacket()",
+      "file_type": "code",
+      "source_file": "shadow_MESH/mysqlHoneypot.js",
+      "source_location": "L234"
+    },
+    {
+      "id": "mysqlhoneypot_mysqlhoneypot_sendfakeresultset",
+      "label": ".sendFakeResultSet()",
+      "file_type": "code",
+      "source_file": "shadow_MESH/mysqlHoneypot.js",
+      "source_location": "L248"
+    },
+    {
+      "id": "mysqlhoneypot_mysqlhoneypot_sendresultsetpackets",
+      "label": ".sendResultSetPackets()",
+      "file_type": "code",
+      "source_file": "shadow_MESH/mysqlHoneypot.js",
+      "source_location": "L267"
+    },
+    {
+      "id": "mysqlhoneypot_mysqlhoneypot_issqlinjectionattempt",
+      "label": ".isSQLInjectionAttempt()",
+      "file_type": "code",
+      "source_file": "shadow_MESH/mysqlHoneypot.js",
+      "source_location": "L296"
+    },
+    {
+      "id": "shadow_mesh_index_js",
+      "label": "index.js",
+      "file_type": "code",
+      "source_file": "shadow_MESH/index.js",
+      "source_location": "L1"
+    },
+    {
+      "id": "index_shadowmesh",
+      "label": "ShadowMesh",
+      "file_type": "code",
+      "source_file": "shadow_MESH/index.js",
+      "source_location": "L7"
+    },
+    {
+      "id": "index_shadowmesh_constructor",
+      "label": ".constructor()",
+      "file_type": "code",
+      "source_file": "shadow_MESH/index.js",
+      "source_location": "L8"
+    },
+    {
+      "id": "index_shadowmesh_start",
+      "label": ".start()",
+      "file_type": "code",
+      "source_file": "shadow_MESH/index.js",
+      "source_location": "L16"
+    },
+    {
+      "id": "index_shadowmesh_stop",
+      "label": ".stop()",
+      "file_type": "code",
+      "source_file": "shadow_MESH/index.js",
+      "source_location": "L72"
+    },
+    {
+      "id": "index_shadowmesh_getstatus",
+      "label": ".getStatus()",
+      "file_type": "code",
+      "source_file": "shadow_MESH/index.js",
+      "source_location": "L99"
+    },
+    {
+      "id": "shadow_mesh_honeypot_js",
+      "label": "honeypot.js",
+      "file_type": "code",
+      "source_file": "shadow_MESH/honeypot.js",
+      "source_location": "L1"
+    },
+    {
+      "id": "honeypot_sshhoneypot",
+      "label": "SSHHoneypot",
+      "file_type": "code",
+      "source_file": "shadow_MESH/honeypot.js",
+      "source_location": "L9"
+    },
+    {
+      "id": "honeypot_sshhoneypot_constructor",
+      "label": ".constructor()",
+      "file_type": "code",
+      "source_file": "shadow_MESH/honeypot.js",
+      "source_location": "L10"
+    },
+    {
+      "id": "honeypot_sshhoneypot_generatehostkey",
+      "label": ".generateHostKey()",
+      "file_type": "code",
+      "source_file": "shadow_MESH/honeypot.js",
+      "source_location": "L19"
+    },
+    {
+      "id": "honeypot_sshhoneypot_start",
+      "label": ".start()",
+      "file_type": "code",
+      "source_file": "shadow_MESH/honeypot.js",
+      "source_location": "L36"
+    },
+    {
+      "id": "honeypot_sshhoneypot_handleauthentication",
+      "label": ".handleAuthentication()",
+      "file_type": "code",
+      "source_file": "shadow_MESH/honeypot.js",
+      "source_location": "L77"
+    },
+    {
+      "id": "honeypot_sshhoneypot_handlesuccessfullogin",
+      "label": ".handleSuccessfulLogin()",
+      "file_type": "code",
+      "source_file": "shadow_MESH/honeypot.js",
+      "source_location": "L121"
+    },
+    {
+      "id": "honeypot_sshhoneypot_handlesession",
+      "label": ".handleSession()",
+      "file_type": "code",
+      "source_file": "shadow_MESH/honeypot.js",
+      "source_location": "L132"
+    },
+    {
+      "id": "honeypot_sshhoneypot_generatefakeresponse",
+      "label": ".generateFakeResponse()",
+      "file_type": "code",
+      "source_file": "shadow_MESH/honeypot.js",
+      "source_location": "L205"
+    },
+    {
+      "id": "honeypot_sshhoneypot_logactivity",
+      "label": ".logActivity()",
+      "file_type": "code",
+      "source_file": "shadow_MESH/honeypot.js",
+      "source_location": "L239"
+    },
+    {
+      "id": "shadow_mesh_generalhoneypot_js",
+      "label": "generalHoneypot.js",
+      "file_type": "code",
+      "source_file": "shadow_MESH/generalHoneypot.js",
+      "source_location": "L1"
+    },
+    {
+      "id": "generalhoneypot_generalhoneypot",
+      "label": "GeneralHoneypot",
+      "file_type": "code",
+      "source_file": "shadow_MESH/generalHoneypot.js",
+      "source_location": "L7"
+    },
+    {
+      "id": "generalhoneypot_generalhoneypot_constructor",
+      "label": ".constructor()",
+      "file_type": "code",
+      "source_file": "shadow_MESH/generalHoneypot.js",
+      "source_location": "L8"
+    },
+    {
+      "id": "generalhoneypot_generalhoneypot_start",
+      "label": ".start()",
+      "file_type": "code",
+      "source_file": "shadow_MESH/generalHoneypot.js",
+      "source_location": "L14"
+    },
+    {
+      "id": "generalhoneypot_generalhoneypot_startportlistener",
+      "label": ".startPortListener()",
+      "file_type": "code",
+      "source_file": "shadow_MESH/generalHoneypot.js",
+      "source_location": "L20"
+    },
+    {
+      "id": "generalhoneypot_generalhoneypot_handleportdata",
+      "label": ".handlePortData()",
+      "file_type": "code",
+      "source_file": "shadow_MESH/generalHoneypot.js",
+      "source_location": "L66"
+    },
+    {
+      "id": "generalhoneypot_generalhoneypot_parsehttp",
+      "label": ".parseHTTP()",
+      "file_type": "code",
+      "source_file": "shadow_MESH/generalHoneypot.js",
+      "source_location": "L134"
+    },
+    {
+      "id": "generalhoneypot_generalhoneypot_parsehttps",
+      "label": ".parseHTTPS()",
+      "file_type": "code",
+      "source_file": "shadow_MESH/generalHoneypot.js",
+      "source_location": "L161"
+    },
+    {
+      "id": "generalhoneypot_generalhoneypot_parsetelnet",
+      "label": ".parseTelnet()",
+      "file_type": "code",
+      "source_file": "shadow_MESH/generalHoneypot.js",
+      "source_location": "L169"
+    },
+    {
+      "id": "generalhoneypot_generalhoneypot_parsesmb",
+      "label": ".parseSMB()",
+      "file_type": "code",
+      "source_file": "shadow_MESH/generalHoneypot.js",
+      "source_location": "L180"
+    },
+    {
+      "id": "generalhoneypot_generalhoneypot_sendinitialresponse",
+      "label": ".sendInitialResponse()",
+      "file_type": "code",
+      "source_file": "shadow_MESH/generalHoneypot.js",
+      "source_location": "L194"
+    },
+    {
+      "id": "generalhoneypot_generalhoneypot_sendhttpresponse",
+      "label": ".sendHTTPResponse()",
+      "file_type": "code",
+      "source_file": "shadow_MESH/generalHoneypot.js",
+      "source_location": "L214"
+    },
+    {
+      "id": "generalhoneypot_generalhoneypot_sendhttpsresponse",
+      "label": ".sendHTTPSResponse()",
+      "file_type": "code",
+      "source_file": "shadow_MESH/generalHoneypot.js",
+      "source_location": "L247"
+    },
+    {
+      "id": "generalhoneypot_generalhoneypot_sendtelnetresponse",
+      "label": ".sendTelnetResponse()",
+      "file_type": "code",
+      "source_file": "shadow_MESH/generalHoneypot.js",
+      "source_location": "L254"
+    },
+    {
+      "id": "generalhoneypot_generalhoneypot_sendsmbresponse",
+      "label": ".sendSMBResponse()",
+      "file_type": "code",
+      "source_file": "shadow_MESH/generalHoneypot.js",
+      "source_location": "L264"
+    },
+    {
+      "id": "generalhoneypot_generalhoneypot_logfinaldata",
+      "label": ".logFinalData()",
+      "file_type": "code",
+      "source_file": "shadow_MESH/generalHoneypot.js",
+      "source_location": "L280"
+    },
+    {
+      "id": "generalhoneypot_generalhoneypot_stop",
+      "label": ".stop()",
+      "file_type": "code",
+      "source_file": "shadow_MESH/generalHoneypot.js",
+      "source_location": "L302"
+    },
+    {
+      "id": "shadow_mesh_portmanager_js",
+      "label": "portManager.js",
+      "file_type": "code",
+      "source_file": "shadow_MESH/portManager.js",
+      "source_location": "L1"
+    },
+    {
+      "id": "portmanager_portmanager",
+      "label": "PortManager",
+      "file_type": "code",
+      "source_file": "shadow_MESH/portManager.js",
+      "source_location": "L6"
+    },
+    {
+      "id": "portmanager_portmanager_constructor",
+      "label": ".constructor()",
+      "file_type": "code",
+      "source_file": "shadow_MESH/portManager.js",
+      "source_location": "L7"
+    },
+    {
+      "id": "portmanager_portmanager_checkportsinuse",
+      "label": ".checkPortsInUse()",
+      "file_type": "code",
+      "source_file": "shadow_MESH/portManager.js",
+      "source_location": "L11"
+    },
+    {
+      "id": "portmanager_portmanager_isportinuse",
+      "label": ".isPortInUse()",
+      "file_type": "code",
+      "source_file": "shadow_MESH/portManager.js",
+      "source_location": "L28"
+    },
+    {
+      "id": "portmanager_portmanager_killprocessesonports",
+      "label": ".killProcessesOnPorts()",
+      "file_type": "code",
+      "source_file": "shadow_MESH/portManager.js",
+      "source_location": "L39"
+    },
+    {
+      "id": "portmanager_portmanager_ensureportsavailable",
+      "label": ".ensurePortsAvailable()",
+      "file_type": "code",
+      "source_file": "shadow_MESH/portManager.js",
+      "source_location": "L76"
+    },
+    {
+      "id": "shadow_mesh_firebase_js",
+      "label": "firebase.js",
+      "file_type": "code",
+      "source_file": "shadow_MESH/firebase.js",
+      "source_location": "L1"
+    },
+    {
+      "id": "firebase_firebaselogger",
+      "label": "FirebaseLogger",
+      "file_type": "code",
+      "source_file": "shadow_MESH/firebase.js",
+      "source_location": "L4"
+    },
+    {
+      "id": "firebase_firebaselogger_constructor",
+      "label": ".constructor()",
+      "file_type": "code",
+      "source_file": "shadow_MESH/firebase.js",
+      "source_location": "L5"
+    },
+    {
+      "id": "firebase_firebaselogger_initializefirebase",
+      "label": ".initializeFirebase()",
+      "file_type": "code",
+      "source_file": "shadow_MESH/firebase.js",
+      "source_location": "L10"
+    },
+    {
+      "id": "firebase_firebaselogger_savelog",
+      "label": ".saveLog()",
+      "file_type": "code",
+      "source_file": "shadow_MESH/firebase.js",
+      "source_location": "L32"
+    },
+    {
+      "id": "firebase_firebaselogger_updateattacktype",
+      "label": ".updateAttackType()",
+      "file_type": "code",
+      "source_file": "shadow_MESH/firebase.js",
+      "source_location": "L64"
+    },
+    {
+      "id": "firebase_firebaselogger_getattemptcount",
+      "label": ".getAttemptCount()",
+      "file_type": "code",
+      "source_file": "shadow_MESH/firebase.js",
+      "source_location": "L80"
+    }
+  ],
+  "edges": [
+    {
+      "source": "shadow_mesh_telegram_js",
+      "target": "node_telegram_bot_api",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "shadow_MESH/telegram.js",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "shadow_mesh_telegram_js",
+      "target": "telegram_telegramalerter",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "shadow_MESH/telegram.js",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "telegram_telegramalerter",
+      "target": "telegram_telegramalerter_constructor",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "shadow_MESH/telegram.js",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "telegram_telegramalerter",
+      "target": "telegram_telegramalerter_sendalert",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "shadow_MESH/telegram.js",
+      "source_location": "L14",
+      "weight": 1.0
+    },
+    {
+      "source": "telegram_telegramalerter",
+      "target": "telegram_telegramalerter_formatalert",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "shadow_MESH/telegram.js",
+      "source_location": "L44",
+      "weight": 1.0
+    },
+    {
+      "source": "telegram_telegramalerter",
+      "target": "telegram_telegramalerter_getrisklevel",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "shadow_MESH/telegram.js",
+      "source_location": "L65",
+      "weight": 1.0
+    },
+    {
+      "source": "telegram_telegramalerter",
+      "target": "telegram_telegramalerter_processqueue",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "shadow_MESH/telegram.js",
+      "source_location": "L73",
+      "weight": 1.0
+    },
+    {
+      "source": "telegram_telegramalerter",
+      "target": "telegram_telegramalerter_shouldalert",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "shadow_MESH/telegram.js",
+      "source_location": "L93",
+      "weight": 1.0
+    },
+    {
+      "source": "telegram_telegramalerter_sendalert",
+      "target": "telegram_telegramalerter_formatalert",
+      "relation": "calls",
+      "confidence": "EXTRACTED",
+      "source_file": "shadow_MESH/telegram.js",
+      "source_location": "L25",
+      "weight": 1.0
+    },
+    {
+      "source": "telegram_telegramalerter_sendalert",
+      "target": "telegram_telegramalerter_processqueue",
+      "relation": "calls",
+      "confidence": "EXTRACTED",
+      "source_file": "shadow_MESH/telegram.js",
+      "source_location": "L40",
+      "weight": 1.0
+    },
+    {
+      "source": "telegram_telegramalerter_formatalert",
+      "target": "telegram_telegramalerter_getrisklevel",
+      "relation": "calls",
+      "confidence": "EXTRACTED",
+      "source_file": "shadow_MESH/telegram.js",
+      "source_location": "L46",
+      "weight": 1.0
+    },
+    {
+      "source": "telegram_telegramalerter_processqueue",
+      "target": "telegram_telegramalerter_sendalert",
+      "relation": "calls",
+      "confidence": "EXTRACTED",
+      "source_file": "shadow_MESH/telegram.js",
+      "source_location": "L81",
+      "weight": 1.0
+    },
+    {
+      "source": "shadow_mesh_test_js",
+      "target": "net",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "shadow_MESH/test.js",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "shadow_mesh_test_js",
+      "target": "ssh2",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "shadow_MESH/test.js",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "shadow_mesh_test_js",
+      "target": "test_shadowmeshtester",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "shadow_MESH/test.js",
+      "source_location": "L5",
+      "weight": 1.0
+    },
+    {
+      "source": "test_shadowmeshtester",
+      "target": "test_shadowmeshtester_constructor",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "shadow_MESH/test.js",
+      "source_location": "L6",
+      "weight": 1.0
+    },
+    {
+      "source": "test_shadowmeshtester",
+      "target": "test_shadowmeshtester_runalltests",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "shadow_MESH/test.js",
+      "source_location": "L10",
+      "weight": 1.0
+    },
+    {
+      "source": "test_shadowmeshtester",
+      "target": "test_shadowmeshtester_testsshhoneypot",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "shadow_MESH/test.js",
+      "source_location": "L29",
+      "weight": 1.0
+    },
+    {
+      "source": "test_shadowmeshtester",
+      "target": "test_shadowmeshtester_testftpconnection",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "shadow_MESH/test.js",
+      "source_location": "L86",
+      "weight": 1.0
+    },
+    {
+      "source": "test_shadowmeshtester",
+      "target": "test_shadowmeshtester_testmysqlconnection",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "shadow_MESH/test.js",
+      "source_location": "L130",
+      "weight": 1.0
+    },
+    {
+      "source": "test_shadowmeshtester",
+      "target": "test_shadowmeshtester_testhttpconnection",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "shadow_MESH/test.js",
+      "source_location": "L170",
+      "weight": 1.0
+    },
+    {
+      "source": "test_shadowmeshtester",
+      "target": "test_shadowmeshtester_testtelnetconnection",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "shadow_MESH/test.js",
+      "source_location": "L212",
+      "weight": 1.0
+    },
+    {
+      "source": "test_shadowmeshtester",
+      "target": "test_shadowmeshtester_printresults",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "shadow_MESH/test.js",
+      "source_location": "L253",
+      "weight": 1.0
+    },
+    {
+      "source": "test_shadowmeshtester",
+      "target": "test_shadowmeshtester_delay",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "shadow_MESH/test.js",
+      "source_location": "L281",
+      "weight": 1.0
+    },
+    {
+      "source": "test_shadowmeshtester_runalltests",
+      "target": "test_shadowmeshtester_delay",
+      "relation": "calls",
+      "confidence": "EXTRACTED",
+      "source_file": "shadow_MESH/test.js",
+      "source_location": "L14",
+      "weight": 1.0
+    },
+    {
+      "source": "test_shadowmeshtester_runalltests",
+      "target": "test_shadowmeshtester_testsshhoneypot",
+      "relation": "calls",
+      "confidence": "EXTRACTED",
+      "source_file": "shadow_MESH/test.js",
+      "source_location": "L17",
+      "weight": 1.0
+    },
+    {
+      "source": "test_shadowmeshtester_runalltests",
+      "target": "test_shadowmeshtester_testftpconnection",
+      "relation": "calls",
+      "confidence": "EXTRACTED",
+      "source_file": "shadow_MESH/test.js",
+      "source_location": "L18",
+      "weight": 1.0
+    },
+    {
+      "source": "test_shadowmeshtester_runalltests",
+      "target": "test_shadowmeshtester_testmysqlconnection",
+      "relation": "calls",
+      "confidence": "EXTRACTED",
+      "source_file": "shadow_MESH/test.js",
+      "source_location": "L19",
+      "weight": 1.0
+    },
+    {
+      "source": "test_shadowmeshtester_runalltests",
+      "target": "test_shadowmeshtester_testhttpconnection",
+      "relation": "calls",
+      "confidence": "EXTRACTED",
+      "source_file": "shadow_MESH/test.js",
+      "source_location": "L20",
+      "weight": 1.0
+    },
+    {
+      "source": "test_shadowmeshtester_runalltests",
+      "target": "test_shadowmeshtester_testtelnetconnection",
+      "relation": "calls",
+      "confidence": "EXTRACTED",
+      "source_file": "shadow_MESH/test.js",
+      "source_location": "L21",
+      "weight": 1.0
+    },
+    {
+      "source": "test_shadowmeshtester_runalltests",
+      "target": "test_shadowmeshtester_printresults",
+      "relation": "calls",
+      "confidence": "EXTRACTED",
+      "source_file": "shadow_MESH/test.js",
+      "source_location": "L23",
+      "weight": 1.0
+    },
+    {
+      "source": "shadow_mesh_gemini_js",
+      "target": "gemini_localthreatanalyzer",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "shadow_MESH/gemini.js",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "gemini_localthreatanalyzer",
+      "target": "gemini_localthreatanalyzer_constructor",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "shadow_MESH/gemini.js",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "gemini_localthreatanalyzer",
+      "target": "gemini_localthreatanalyzer_classifythreat",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "shadow_MESH/gemini.js",
+      "source_location": "L7",
+      "weight": 1.0
+    },
+    {
+      "source": "gemini_localthreatanalyzer",
+      "target": "gemini_localthreatanalyzer_fallbackclassification",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "shadow_MESH/gemini.js",
+      "source_location": "L11",
+      "weight": 1.0
+    },
+    {
+      "source": "gemini_localthreatanalyzer_classifythreat",
+      "target": "gemini_localthreatanalyzer_fallbackclassification",
+      "relation": "calls",
+      "confidence": "EXTRACTED",
+      "source_file": "shadow_MESH/gemini.js",
+      "source_location": "L8",
+      "weight": 1.0
+    },
+    {
+      "source": "shadow_mesh_cleanup_ports_js",
+      "target": "shadow_mesh_portmanager_ts",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "shadow_MESH/cleanup-ports.js",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "shadow_mesh_cleanup_ports_js",
+      "target": "cleanup_ports_cleanupports",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "shadow_MESH/cleanup-ports.js",
+      "source_location": "L5",
+      "weight": 1.0
+    },
+    {
+      "source": "shadow_mesh_ftphoneypot_js",
+      "target": "net",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "shadow_MESH/ftpHoneypot.js",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "shadow_mesh_ftphoneypot_js",
+      "target": "uuid",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "shadow_MESH/ftpHoneypot.js",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "shadow_mesh_ftphoneypot_js",
+      "target": "shadow_mesh_firebase_ts",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "shadow_MESH/ftpHoneypot.js",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "shadow_mesh_ftphoneypot_js",
+      "target": "shadow_mesh_gemini_ts",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "shadow_MESH/ftpHoneypot.js",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "shadow_mesh_ftphoneypot_js",
+      "target": "shadow_mesh_telegram_ts",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "shadow_MESH/ftpHoneypot.js",
+      "source_location": "L5",
+      "weight": 1.0
+    },
+    {
+      "source": "shadow_mesh_ftphoneypot_js",
+      "target": "ftphoneypot_ftphoneypot",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "shadow_MESH/ftpHoneypot.js",
+      "source_location": "L7",
+      "weight": 1.0
+    },
+    {
+      "source": "ftphoneypot_ftphoneypot",
+      "target": "ftphoneypot_ftphoneypot_constructor",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "shadow_MESH/ftpHoneypot.js",
+      "source_location": "L8",
+      "weight": 1.0
+    },
+    {
+      "source": "ftphoneypot_ftphoneypot",
+      "target": "ftphoneypot_ftphoneypot_start",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "shadow_MESH/ftpHoneypot.js",
+      "source_location": "L15",
+      "weight": 1.0
+    },
+    {
+      "source": "ftphoneypot_ftphoneypot",
+      "target": "ftphoneypot_ftphoneypot_handleftpcommand",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "shadow_MESH/ftpHoneypot.js",
+      "source_location": "L75",
+      "weight": 1.0
+    },
+    {
+      "source": "ftphoneypot_ftphoneypot",
+      "target": "ftphoneypot_ftphoneypot_handlelogin",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "shadow_MESH/ftpHoneypot.js",
+      "source_location": "L190",
+      "weight": 1.0
+    },
+    {
+      "source": "ftphoneypot_ftphoneypot",
+      "target": "ftphoneypot_ftphoneypot_logcommand",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "shadow_MESH/ftpHoneypot.js",
+      "source_location": "L219",
+      "weight": 1.0
+    },
+    {
+      "source": "ftphoneypot_ftphoneypot_handleftpcommand",
+      "target": "ftphoneypot_ftphoneypot_logcommand",
+      "relation": "calls",
+      "confidence": "EXTRACTED",
+      "source_file": "shadow_MESH/ftpHoneypot.js",
+      "source_location": "L87",
+      "weight": 1.0
+    },
+    {
+      "source": "ftphoneypot_ftphoneypot_handleftpcommand",
+      "target": "ftphoneypot_ftphoneypot_handlelogin",
+      "relation": "calls",
+      "confidence": "EXTRACTED",
+      "source_file": "shadow_MESH/ftpHoneypot.js",
+      "source_location": "L96",
+      "weight": 1.0
+    },
+    {
+      "source": "shadow_mesh_mysqlhoneypot_js",
+      "target": "net",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "shadow_MESH/mysqlHoneypot.js",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "shadow_mesh_mysqlhoneypot_js",
+      "target": "uuid",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "shadow_MESH/mysqlHoneypot.js",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "shadow_mesh_mysqlhoneypot_js",
+      "target": "shadow_mesh_firebase_ts",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "shadow_MESH/mysqlHoneypot.js",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "shadow_mesh_mysqlhoneypot_js",
+      "target": "shadow_mesh_gemini_ts",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "shadow_MESH/mysqlHoneypot.js",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "shadow_mesh_mysqlhoneypot_js",
+      "target": "shadow_mesh_telegram_ts",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "shadow_MESH/mysqlHoneypot.js",
+      "source_location": "L5",
+      "weight": 1.0
+    },
+    {
+      "source": "shadow_mesh_mysqlhoneypot_js",
+      "target": "mysqlhoneypot_mysqlhoneypot",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "shadow_MESH/mysqlHoneypot.js",
+      "source_location": "L7",
+      "weight": 1.0
+    },
+    {
+      "source": "mysqlhoneypot_mysqlhoneypot",
+      "target": "mysqlhoneypot_mysqlhoneypot_constructor",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "shadow_MESH/mysqlHoneypot.js",
+      "source_location": "L8",
+      "weight": 1.0
+    },
+    {
+      "source": "mysqlhoneypot_mysqlhoneypot",
+      "target": "mysqlhoneypot_mysqlhoneypot_start",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "shadow_MESH/mysqlHoneypot.js",
+      "source_location": "L14",
+      "weight": 1.0
+    },
+    {
+      "source": "mysqlhoneypot_mysqlhoneypot",
+      "target": "mysqlhoneypot_mysqlhoneypot_sendhandshake",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "shadow_MESH/mysqlHoneypot.js",
+      "source_location": "L52",
+      "weight": 1.0
+    },
+    {
+      "source": "mysqlhoneypot_mysqlhoneypot",
+      "target": "mysqlhoneypot_mysqlhoneypot_handleclientdata",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "shadow_MESH/mysqlHoneypot.js",
+      "source_location": "L89",
+      "weight": 1.0
+    },
+    {
+      "source": "mysqlhoneypot_mysqlhoneypot",
+      "target": "mysqlhoneypot_mysqlhoneypot_parseloginattempt",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "shadow_MESH/mysqlHoneypot.js",
+      "source_location": "L121",
+      "weight": 1.0
+    },
+    {
+      "source": "mysqlhoneypot_mysqlhoneypot",
+      "target": "mysqlhoneypot_mysqlhoneypot_handlelogin",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "shadow_MESH/mysqlHoneypot.js",
+      "source_location": "L150",
+      "weight": 1.0
+    },
+    {
+      "source": "mysqlhoneypot_mysqlhoneypot",
+      "target": "mysqlhoneypot_mysqlhoneypot_handlequery",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "shadow_MESH/mysqlHoneypot.js",
+      "source_location": "L184",
+      "weight": 1.0
+    },
+    {
+      "source": "mysqlhoneypot_mysqlhoneypot",
+      "target": "mysqlhoneypot_mysqlhoneypot_lograwdata",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "shadow_MESH/mysqlHoneypot.js",
+      "source_location": "L214",
+      "weight": 1.0
+    },
+    {
+      "source": "mysqlhoneypot_mysqlhoneypot",
+      "target": "mysqlhoneypot_mysqlhoneypot_sendokpacket",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "shadow_MESH/mysqlHoneypot.js",
+      "source_location": "L234",
+      "weight": 1.0
+    },
+    {
+      "source": "mysqlhoneypot_mysqlhoneypot",
+      "target": "mysqlhoneypot_mysqlhoneypot_sendfakeresultset",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "shadow_MESH/mysqlHoneypot.js",
+      "source_location": "L248",
+      "weight": 1.0
+    },
+    {
+      "source": "mysqlhoneypot_mysqlhoneypot",
+      "target": "mysqlhoneypot_mysqlhoneypot_sendresultsetpackets",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "shadow_MESH/mysqlHoneypot.js",
+      "source_location": "L267",
+      "weight": 1.0
+    },
+    {
+      "source": "mysqlhoneypot_mysqlhoneypot",
+      "target": "mysqlhoneypot_mysqlhoneypot_issqlinjectionattempt",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "shadow_MESH/mysqlHoneypot.js",
+      "source_location": "L296",
+      "weight": 1.0
+    },
+    {
+      "source": "mysqlhoneypot_mysqlhoneypot_handleclientdata",
+      "target": "mysqlhoneypot_mysqlhoneypot_parseloginattempt",
+      "relation": "calls",
+      "confidence": "EXTRACTED",
+      "source_file": "shadow_MESH/mysqlHoneypot.js",
+      "source_location": "L99",
+      "weight": 1.0
+    },
+    {
+      "source": "mysqlhoneypot_mysqlhoneypot_handleclientdata",
+      "target": "mysqlhoneypot_mysqlhoneypot_handlelogin",
+      "relation": "calls",
+      "confidence": "EXTRACTED",
+      "source_file": "shadow_MESH/mysqlHoneypot.js",
+      "source_location": "L101",
+      "weight": 1.0
+    },
+    {
+      "source": "mysqlhoneypot_mysqlhoneypot_handleclientdata",
+      "target": "mysqlhoneypot_mysqlhoneypot_handlequery",
+      "relation": "calls",
+      "confidence": "EXTRACTED",
+      "source_file": "shadow_MESH/mysqlHoneypot.js",
+      "source_location": "L109",
+      "weight": 1.0
+    },
+    {
+      "source": "mysqlhoneypot_mysqlhoneypot_handleclientdata",
+      "target": "mysqlhoneypot_mysqlhoneypot_lograwdata",
+      "relation": "calls",
+      "confidence": "EXTRACTED",
+      "source_file": "shadow_MESH/mysqlHoneypot.js",
+      "source_location": "L114",
+      "weight": 1.0
+    },
+    {
+      "source": "mysqlhoneypot_mysqlhoneypot_handlelogin",
+      "target": "mysqlhoneypot_mysqlhoneypot_sendokpacket",
+      "relation": "calls",
+      "confidence": "EXTRACTED",
+      "source_file": "shadow_MESH/mysqlHoneypot.js",
+      "source_location": "L181",
+      "weight": 1.0
+    },
+    {
+      "source": "mysqlhoneypot_mysqlhoneypot_handlequery",
+      "target": "mysqlhoneypot_mysqlhoneypot_issqlinjectionattempt",
+      "relation": "calls",
+      "confidence": "EXTRACTED",
+      "source_file": "shadow_MESH/mysqlHoneypot.js",
+      "source_location": "L205",
+      "weight": 1.0
+    },
+    {
+      "source": "mysqlhoneypot_mysqlhoneypot_handlequery",
+      "target": "mysqlhoneypot_mysqlhoneypot_sendfakeresultset",
+      "relation": "calls",
+      "confidence": "EXTRACTED",
+      "source_file": "shadow_MESH/mysqlHoneypot.js",
+      "source_location": "L211",
+      "weight": 1.0
+    },
+    {
+      "source": "mysqlhoneypot_mysqlhoneypot_sendfakeresultset",
+      "target": "mysqlhoneypot_mysqlhoneypot_sendresultsetpackets",
+      "relation": "calls",
+      "confidence": "EXTRACTED",
+      "source_file": "shadow_MESH/mysqlHoneypot.js",
+      "source_location": "L260",
+      "weight": 1.0
+    },
+    {
+      "source": "mysqlhoneypot_mysqlhoneypot_sendfakeresultset",
+      "target": "mysqlhoneypot_mysqlhoneypot_sendokpacket",
+      "relation": "calls",
+      "confidence": "EXTRACTED",
+      "source_file": "shadow_MESH/mysqlHoneypot.js",
+      "source_location": "L263",
+      "weight": 1.0
+    },
+    {
+      "source": "mysqlhoneypot_mysqlhoneypot_sendresultsetpackets",
+      "target": "mysqlhoneypot_mysqlhoneypot_sendokpacket",
+      "relation": "calls",
+      "confidence": "EXTRACTED",
+      "source_file": "shadow_MESH/mysqlHoneypot.js",
+      "source_location": "L293",
+      "weight": 1.0
+    },
+    {
+      "source": "shadow_mesh_index_js",
+      "target": "shadow_mesh_honeypot_ts",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "shadow_MESH/index.js",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "shadow_mesh_index_js",
+      "target": "shadow_mesh_ftphoneypot_ts",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "shadow_MESH/index.js",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "shadow_mesh_index_js",
+      "target": "shadow_mesh_mysqlhoneypot_ts",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "shadow_MESH/index.js",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "shadow_mesh_index_js",
+      "target": "shadow_mesh_generalhoneypot_ts",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "shadow_MESH/index.js",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "shadow_mesh_index_js",
+      "target": "shadow_mesh_portmanager_ts",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "shadow_MESH/index.js",
+      "source_location": "L5",
+      "weight": 1.0
+    },
+    {
+      "source": "shadow_mesh_index_js",
+      "target": "index_shadowmesh",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "shadow_MESH/index.js",
+      "source_location": "L7",
+      "weight": 1.0
+    },
+    {
+      "source": "index_shadowmesh",
+      "target": "index_shadowmesh_constructor",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "shadow_MESH/index.js",
+      "source_location": "L8",
+      "weight": 1.0
+    },
+    {
+      "source": "index_shadowmesh",
+      "target": "index_shadowmesh_start",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "shadow_MESH/index.js",
+      "source_location": "L16",
+      "weight": 1.0
+    },
+    {
+      "source": "index_shadowmesh",
+      "target": "index_shadowmesh_stop",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "shadow_MESH/index.js",
+      "source_location": "L72",
+      "weight": 1.0
+    },
+    {
+      "source": "index_shadowmesh",
+      "target": "index_shadowmesh_getstatus",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "shadow_MESH/index.js",
+      "source_location": "L99",
+      "weight": 1.0
+    },
+    {
+      "source": "shadow_mesh_honeypot_js",
+      "target": "ssh2",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "shadow_MESH/honeypot.js",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "shadow_mesh_honeypot_js",
+      "target": "uuid",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "shadow_MESH/honeypot.js",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "shadow_mesh_honeypot_js",
+      "target": "shadow_mesh_firebase_ts",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "shadow_MESH/honeypot.js",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "shadow_mesh_honeypot_js",
+      "target": "shadow_mesh_gemini_ts",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "shadow_MESH/honeypot.js",
+      "source_location": "L5",
+      "weight": 1.0
+    },
+    {
+      "source": "shadow_mesh_honeypot_js",
+      "target": "shadow_mesh_telegram_ts",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "shadow_MESH/honeypot.js",
+      "source_location": "L6",
+      "weight": 1.0
+    },
+    {
+      "source": "shadow_mesh_honeypot_js",
+      "target": "crypto",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "shadow_MESH/honeypot.js",
+      "source_location": "L7",
+      "weight": 1.0
+    },
+    {
+      "source": "shadow_mesh_honeypot_js",
+      "target": "honeypot_sshhoneypot",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "shadow_MESH/honeypot.js",
+      "source_location": "L9",
+      "weight": 1.0
+    },
+    {
+      "source": "honeypot_sshhoneypot",
+      "target": "honeypot_sshhoneypot_constructor",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "shadow_MESH/honeypot.js",
+      "source_location": "L10",
+      "weight": 1.0
+    },
+    {
+      "source": "honeypot_sshhoneypot",
+      "target": "honeypot_sshhoneypot_generatehostkey",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "shadow_MESH/honeypot.js",
+      "source_location": "L19",
+      "weight": 1.0
+    },
+    {
+      "source": "honeypot_sshhoneypot",
+      "target": "honeypot_sshhoneypot_start",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "shadow_MESH/honeypot.js",
+      "source_location": "L36",
+      "weight": 1.0
+    },
+    {
+      "source": "honeypot_sshhoneypot",
+      "target": "honeypot_sshhoneypot_handleauthentication",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "shadow_MESH/honeypot.js",
+      "source_location": "L77",
+      "weight": 1.0
+    },
+    {
+      "source": "honeypot_sshhoneypot",
+      "target": "honeypot_sshhoneypot_handlesuccessfullogin",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "shadow_MESH/honeypot.js",
+      "source_location": "L121",
+      "weight": 1.0
+    },
+    {
+      "source": "honeypot_sshhoneypot",
+      "target": "honeypot_sshhoneypot_handlesession",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "shadow_MESH/honeypot.js",
+      "source_location": "L132",
+      "weight": 1.0
+    },
+    {
+      "source": "honeypot_sshhoneypot",
+      "target": "honeypot_sshhoneypot_generatefakeresponse",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "shadow_MESH/honeypot.js",
+      "source_location": "L205",
+      "weight": 1.0
+    },
+    {
+      "source": "honeypot_sshhoneypot",
+      "target": "honeypot_sshhoneypot_logactivity",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "shadow_MESH/honeypot.js",
+      "source_location": "L239",
+      "weight": 1.0
+    },
+    {
+      "source": "honeypot_sshhoneypot_constructor",
+      "target": "honeypot_sshhoneypot_generatehostkey",
+      "relation": "calls",
+      "confidence": "EXTRACTED",
+      "source_file": "shadow_MESH/honeypot.js",
+      "source_location": "L13",
+      "weight": 1.0
+    },
+    {
+      "source": "honeypot_sshhoneypot_handlesuccessfullogin",
+      "target": "honeypot_sshhoneypot_logactivity",
+      "relation": "calls",
+      "confidence": "EXTRACTED",
+      "source_file": "shadow_MESH/honeypot.js",
+      "source_location": "L126",
+      "weight": 1.0
+    },
+    {
+      "source": "shadow_mesh_generalhoneypot_js",
+      "target": "net",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "shadow_MESH/generalHoneypot.js",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "shadow_mesh_generalhoneypot_js",
+      "target": "uuid",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "shadow_MESH/generalHoneypot.js",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "shadow_mesh_generalhoneypot_js",
+      "target": "shadow_mesh_firebase_ts",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "shadow_MESH/generalHoneypot.js",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "shadow_mesh_generalhoneypot_js",
+      "target": "shadow_mesh_gemini_ts",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "shadow_MESH/generalHoneypot.js",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "shadow_mesh_generalhoneypot_js",
+      "target": "shadow_mesh_telegram_ts",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "shadow_MESH/generalHoneypot.js",
+      "source_location": "L5",
+      "weight": 1.0
+    },
+    {
+      "source": "shadow_mesh_generalhoneypot_js",
+      "target": "generalhoneypot_generalhoneypot",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "shadow_MESH/generalHoneypot.js",
+      "source_location": "L7",
+      "weight": 1.0
+    },
+    {
+      "source": "generalhoneypot_generalhoneypot",
+      "target": "generalhoneypot_generalhoneypot_constructor",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "shadow_MESH/generalHoneypot.js",
+      "source_location": "L8",
+      "weight": 1.0
+    },
+    {
+      "source": "generalhoneypot_generalhoneypot",
+      "target": "generalhoneypot_generalhoneypot_start",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "shadow_MESH/generalHoneypot.js",
+      "source_location": "L14",
+      "weight": 1.0
+    },
+    {
+      "source": "generalhoneypot_generalhoneypot",
+      "target": "generalhoneypot_generalhoneypot_startportlistener",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "shadow_MESH/generalHoneypot.js",
+      "source_location": "L20",
+      "weight": 1.0
+    },
+    {
+      "source": "generalhoneypot_generalhoneypot",
+      "target": "generalhoneypot_generalhoneypot_handleportdata",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "shadow_MESH/generalHoneypot.js",
+      "source_location": "L66",
+      "weight": 1.0
+    },
+    {
+      "source": "generalhoneypot_generalhoneypot",
+      "target": "generalhoneypot_generalhoneypot_parsehttp",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "shadow_MESH/generalHoneypot.js",
+      "source_location": "L134",
+      "weight": 1.0
+    },
+    {
+      "source": "generalhoneypot_generalhoneypot",
+      "target": "generalhoneypot_generalhoneypot_parsehttps",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "shadow_MESH/generalHoneypot.js",
+      "source_location": "L161",
+      "weight": 1.0
+    },
+    {
+      "source": "generalhoneypot_generalhoneypot",
+      "target": "generalhoneypot_generalhoneypot_parsetelnet",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "shadow_MESH/generalHoneypot.js",
+      "source_location": "L169",
+      "weight": 1.0
+    },
+    {
+      "source": "generalhoneypot_generalhoneypot",
+      "target": "generalhoneypot_generalhoneypot_parsesmb",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "shadow_MESH/generalHoneypot.js",
+      "source_location": "L180",
+      "weight": 1.0
+    },
+    {
+      "source": "generalhoneypot_generalhoneypot",
+      "target": "generalhoneypot_generalhoneypot_sendinitialresponse",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "shadow_MESH/generalHoneypot.js",
+      "source_location": "L194",
+      "weight": 1.0
+    },
+    {
+      "source": "generalhoneypot_generalhoneypot",
+      "target": "generalhoneypot_generalhoneypot_sendhttpresponse",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "shadow_MESH/generalHoneypot.js",
+      "source_location": "L214",
+      "weight": 1.0
+    },
+    {
+      "source": "generalhoneypot_generalhoneypot",
+      "target": "generalhoneypot_generalhoneypot_sendhttpsresponse",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "shadow_MESH/generalHoneypot.js",
+      "source_location": "L247",
+      "weight": 1.0
+    },
+    {
+      "source": "generalhoneypot_generalhoneypot",
+      "target": "generalhoneypot_generalhoneypot_sendtelnetresponse",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "shadow_MESH/generalHoneypot.js",
+      "source_location": "L254",
+      "weight": 1.0
+    },
+    {
+      "source": "generalhoneypot_generalhoneypot",
+      "target": "generalhoneypot_generalhoneypot_sendsmbresponse",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "shadow_MESH/generalHoneypot.js",
+      "source_location": "L264",
+      "weight": 1.0
+    },
+    {
+      "source": "generalhoneypot_generalhoneypot",
+      "target": "generalhoneypot_generalhoneypot_logfinaldata",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "shadow_MESH/generalHoneypot.js",
+      "source_location": "L280",
+      "weight": 1.0
+    },
+    {
+      "source": "generalhoneypot_generalhoneypot",
+      "target": "generalhoneypot_generalhoneypot_stop",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "shadow_MESH/generalHoneypot.js",
+      "source_location": "L302",
+      "weight": 1.0
+    },
+    {
+      "source": "generalhoneypot_generalhoneypot_handleportdata",
+      "target": "generalhoneypot_generalhoneypot_parsehttp",
+      "relation": "calls",
+      "confidence": "EXTRACTED",
+      "source_file": "shadow_MESH/generalHoneypot.js",
+      "source_location": "L82",
+      "weight": 1.0
+    },
+    {
+      "source": "generalhoneypot_generalhoneypot_handleportdata",
+      "target": "generalhoneypot_generalhoneypot_sendhttpresponse",
+      "relation": "calls",
+      "confidence": "EXTRACTED",
+      "source_file": "shadow_MESH/generalHoneypot.js",
+      "source_location": "L84",
+      "weight": 1.0
+    },
+    {
+      "source": "generalhoneypot_generalhoneypot_handleportdata",
+      "target": "generalhoneypot_generalhoneypot_parsehttps",
+      "relation": "calls",
+      "confidence": "EXTRACTED",
+      "source_file": "shadow_MESH/generalHoneypot.js",
+      "source_location": "L88",
+      "weight": 1.0
+    },
+    {
+      "source": "generalhoneypot_generalhoneypot_handleportdata",
+      "target": "generalhoneypot_generalhoneypot_sendhttpsresponse",
+      "relation": "calls",
+      "confidence": "EXTRACTED",
+      "source_file": "shadow_MESH/generalHoneypot.js",
+      "source_location": "L90",
+      "weight": 1.0
+    },
+    {
+      "source": "generalhoneypot_generalhoneypot_handleportdata",
+      "target": "generalhoneypot_generalhoneypot_parsetelnet",
+      "relation": "calls",
+      "confidence": "EXTRACTED",
+      "source_file": "shadow_MESH/generalHoneypot.js",
+      "source_location": "L94",
+      "weight": 1.0
+    },
+    {
+      "source": "generalhoneypot_generalhoneypot_handleportdata",
+      "target": "generalhoneypot_generalhoneypot_sendtelnetresponse",
+      "relation": "calls",
+      "confidence": "EXTRACTED",
+      "source_file": "shadow_MESH/generalHoneypot.js",
+      "source_location": "L96",
+      "weight": 1.0
+    },
+    {
+      "source": "generalhoneypot_generalhoneypot_handleportdata",
+      "target": "generalhoneypot_generalhoneypot_parsesmb",
+      "relation": "calls",
+      "confidence": "EXTRACTED",
+      "source_file": "shadow_MESH/generalHoneypot.js",
+      "source_location": "L100",
+      "weight": 1.0
+    },
+    {
+      "source": "generalhoneypot_generalhoneypot_handleportdata",
+      "target": "generalhoneypot_generalhoneypot_sendsmbresponse",
+      "relation": "calls",
+      "confidence": "EXTRACTED",
+      "source_file": "shadow_MESH/generalHoneypot.js",
+      "source_location": "L102",
+      "weight": 1.0
+    },
+    {
+      "source": "shadow_mesh_portmanager_js",
+      "target": "child_process",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "shadow_MESH/portManager.js",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "shadow_mesh_portmanager_js",
+      "target": "util",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "shadow_MESH/portManager.js",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "shadow_mesh_portmanager_js",
+      "target": "portmanager_portmanager",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "shadow_MESH/portManager.js",
+      "source_location": "L6",
+      "weight": 1.0
+    },
+    {
+      "source": "portmanager_portmanager",
+      "target": "portmanager_portmanager_constructor",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "shadow_MESH/portManager.js",
+      "source_location": "L7",
+      "weight": 1.0
+    },
+    {
+      "source": "portmanager_portmanager",
+      "target": "portmanager_portmanager_checkportsinuse",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "shadow_MESH/portManager.js",
+      "source_location": "L11",
+      "weight": 1.0
+    },
+    {
+      "source": "portmanager_portmanager",
+      "target": "portmanager_portmanager_isportinuse",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "shadow_MESH/portManager.js",
+      "source_location": "L28",
+      "weight": 1.0
+    },
+    {
+      "source": "portmanager_portmanager",
+      "target": "portmanager_portmanager_killprocessesonports",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "shadow_MESH/portManager.js",
+      "source_location": "L39",
+      "weight": 1.0
+    },
+    {
+      "source": "portmanager_portmanager",
+      "target": "portmanager_portmanager_ensureportsavailable",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "shadow_MESH/portManager.js",
+      "source_location": "L76",
+      "weight": 1.0
+    },
+    {
+      "source": "portmanager_portmanager_checkportsinuse",
+      "target": "portmanager_portmanager_isportinuse",
+      "relation": "calls",
+      "confidence": "EXTRACTED",
+      "source_file": "shadow_MESH/portManager.js",
+      "source_location": "L16",
+      "weight": 1.0
+    },
+    {
+      "source": "portmanager_portmanager_ensureportsavailable",
+      "target": "portmanager_portmanager_checkportsinuse",
+      "relation": "calls",
+      "confidence": "EXTRACTED",
+      "source_file": "shadow_MESH/portManager.js",
+      "source_location": "L79",
+      "weight": 1.0
+    },
+    {
+      "source": "portmanager_portmanager_ensureportsavailable",
+      "target": "portmanager_portmanager_killprocessesonports",
+      "relation": "calls",
+      "confidence": "EXTRACTED",
+      "source_file": "shadow_MESH/portManager.js",
+      "source_location": "L85",
+      "weight": 1.0
+    },
+    {
+      "source": "shadow_mesh_firebase_js",
+      "target": "firebase_admin",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "shadow_MESH/firebase.js",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "shadow_mesh_firebase_js",
+      "target": "fs",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "shadow_MESH/firebase.js",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "shadow_mesh_firebase_js",
+      "target": "firebase_firebaselogger",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "shadow_MESH/firebase.js",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "firebase_firebaselogger",
+      "target": "firebase_firebaselogger_constructor",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "shadow_MESH/firebase.js",
+      "source_location": "L5",
+      "weight": 1.0
+    },
+    {
+      "source": "firebase_firebaselogger",
+      "target": "firebase_firebaselogger_initializefirebase",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "shadow_MESH/firebase.js",
+      "source_location": "L10",
+      "weight": 1.0
+    },
+    {
+      "source": "firebase_firebaselogger",
+      "target": "firebase_firebaselogger_savelog",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "shadow_MESH/firebase.js",
+      "source_location": "L32",
+      "weight": 1.0
+    },
+    {
+      "source": "firebase_firebaselogger",
+      "target": "firebase_firebaselogger_updateattacktype",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "shadow_MESH/firebase.js",
+      "source_location": "L64",
+      "weight": 1.0
+    },
+    {
+      "source": "firebase_firebaselogger",
+      "target": "firebase_firebaselogger_getattemptcount",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "shadow_MESH/firebase.js",
+      "source_location": "L80",
+      "weight": 1.0
+    },
+    {
+      "source": "firebase_firebaselogger_constructor",
+      "target": "firebase_firebaselogger_initializefirebase",
+      "relation": "calls",
+      "confidence": "EXTRACTED",
+      "source_file": "shadow_MESH/firebase.js",
+      "source_location": "L7",
+      "weight": 1.0
+    },
+    {
+      "source": "cleanup_ports_cleanupports",
+      "target": "portmanager_portmanager_checkportsinuse",
+      "relation": "calls",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "shadow_MESH/cleanup-ports.js",
+      "source_location": "L10",
+      "weight": 1.0
+    },
+    {
+      "source": "cleanup_ports_cleanupports",
+      "target": "portmanager_portmanager_killprocessesonports",
+      "relation": "calls",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "shadow_MESH/cleanup-ports.js",
+      "source_location": "L20",
+      "weight": 1.0
+    },
+    {
+      "source": "ftphoneypot_ftphoneypot_handleftpcommand",
+      "target": "telegram_telegramalerter_sendalert",
+      "relation": "calls",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "shadow_MESH/ftpHoneypot.js",
+      "source_location": "L102",
+      "weight": 1.0
+    },
+    {
+      "source": "ftphoneypot_ftphoneypot_handlelogin",
+      "target": "firebase_firebaselogger_savelog",
+      "relation": "calls",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "shadow_MESH/ftpHoneypot.js",
+      "source_location": "L207",
+      "weight": 1.0
+    },
+    {
+      "source": "ftphoneypot_ftphoneypot_handlelogin",
+      "target": "gemini_localthreatanalyzer_classifythreat",
+      "relation": "calls",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "shadow_MESH/ftpHoneypot.js",
+      "source_location": "L209",
+      "weight": 1.0
+    },
+    {
+      "source": "ftphoneypot_ftphoneypot_handlelogin",
+      "target": "firebase_firebaselogger_updateattacktype",
+      "relation": "calls",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "shadow_MESH/ftpHoneypot.js",
+      "source_location": "L210",
+      "weight": 1.0
+    },
+    {
+      "source": "ftphoneypot_ftphoneypot_handlelogin",
+      "target": "telegram_telegramalerter_shouldalert",
+      "relation": "calls",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "shadow_MESH/ftpHoneypot.js",
+      "source_location": "L213",
+      "weight": 1.0
+    },
+    {
+      "source": "ftphoneypot_ftphoneypot_handlelogin",
+      "target": "telegram_telegramalerter_sendalert",
+      "relation": "calls",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "shadow_MESH/ftpHoneypot.js",
+      "source_location": "L214",
+      "weight": 1.0
+    },
+    {
+      "source": "ftphoneypot_ftphoneypot_logcommand",
+      "target": "firebase_firebaselogger_getattemptcount",
+      "relation": "calls",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "shadow_MESH/ftpHoneypot.js",
+      "source_location": "L225",
+      "weight": 1.0
+    },
+    {
+      "source": "ftphoneypot_ftphoneypot_logcommand",
+      "target": "firebase_firebaselogger_savelog",
+      "relation": "calls",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "shadow_MESH/ftpHoneypot.js",
+      "source_location": "L231",
+      "weight": 1.0
+    },
+    {
+      "source": "ftphoneypot_ftphoneypot_logcommand",
+      "target": "gemini_localthreatanalyzer_classifythreat",
+      "relation": "calls",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "shadow_MESH/ftpHoneypot.js",
+      "source_location": "L233",
+      "weight": 1.0
+    },
+    {
+      "source": "ftphoneypot_ftphoneypot_logcommand",
+      "target": "firebase_firebaselogger_updateattacktype",
+      "relation": "calls",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "shadow_MESH/ftpHoneypot.js",
+      "source_location": "L234",
+      "weight": 1.0
+    },
+    {
+      "source": "ftphoneypot_ftphoneypot_logcommand",
+      "target": "telegram_telegramalerter_sendalert",
+      "relation": "calls",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "shadow_MESH/ftpHoneypot.js",
+      "source_location": "L238",
+      "weight": 1.0
+    },
+    {
+      "source": "mysqlhoneypot_mysqlhoneypot_handlelogin",
+      "target": "firebase_firebaselogger_savelog",
+      "relation": "calls",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "shadow_MESH/mysqlHoneypot.js",
+      "source_location": "L169",
+      "weight": 1.0
+    },
+    {
+      "source": "mysqlhoneypot_mysqlhoneypot_handlelogin",
+      "target": "gemini_localthreatanalyzer_classifythreat",
+      "relation": "calls",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "shadow_MESH/mysqlHoneypot.js",
+      "source_location": "L171",
+      "weight": 1.0
+    },
+    {
+      "source": "mysqlhoneypot_mysqlhoneypot_handlelogin",
+      "target": "firebase_firebaselogger_updateattacktype",
+      "relation": "calls",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "shadow_MESH/mysqlHoneypot.js",
+      "source_location": "L172",
+      "weight": 1.0
+    },
+    {
+      "source": "mysqlhoneypot_mysqlhoneypot_handlelogin",
+      "target": "telegram_telegramalerter_shouldalert",
+      "relation": "calls",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "shadow_MESH/mysqlHoneypot.js",
+      "source_location": "L175",
+      "weight": 1.0
+    },
+    {
+      "source": "mysqlhoneypot_mysqlhoneypot_handlelogin",
+      "target": "telegram_telegramalerter_sendalert",
+      "relation": "calls",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "shadow_MESH/mysqlHoneypot.js",
+      "source_location": "L176",
+      "weight": 1.0
+    },
+    {
+      "source": "mysqlhoneypot_mysqlhoneypot_handlequery",
+      "target": "firebase_firebaselogger_getattemptcount",
+      "relation": "calls",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "shadow_MESH/mysqlHoneypot.js",
+      "source_location": "L193",
+      "weight": 1.0
+    },
+    {
+      "source": "mysqlhoneypot_mysqlhoneypot_handlequery",
+      "target": "firebase_firebaselogger_savelog",
+      "relation": "calls",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "shadow_MESH/mysqlHoneypot.js",
+      "source_location": "L199",
+      "weight": 1.0
+    },
+    {
+      "source": "mysqlhoneypot_mysqlhoneypot_handlequery",
+      "target": "gemini_localthreatanalyzer_classifythreat",
+      "relation": "calls",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "shadow_MESH/mysqlHoneypot.js",
+      "source_location": "L201",
+      "weight": 1.0
+    },
+    {
+      "source": "mysqlhoneypot_mysqlhoneypot_handlequery",
+      "target": "firebase_firebaselogger_updateattacktype",
+      "relation": "calls",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "shadow_MESH/mysqlHoneypot.js",
+      "source_location": "L202",
+      "weight": 1.0
+    },
+    {
+      "source": "mysqlhoneypot_mysqlhoneypot_handlequery",
+      "target": "telegram_telegramalerter_sendalert",
+      "relation": "calls",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "shadow_MESH/mysqlHoneypot.js",
+      "source_location": "L206",
+      "weight": 1.0
+    },
+    {
+      "source": "mysqlhoneypot_mysqlhoneypot_lograwdata",
+      "target": "firebase_firebaselogger_getattemptcount",
+      "relation": "calls",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "shadow_MESH/mysqlHoneypot.js",
+      "source_location": "L221",
+      "weight": 1.0
+    },
+    {
+      "source": "mysqlhoneypot_mysqlhoneypot_lograwdata",
+      "target": "firebase_firebaselogger_savelog",
+      "relation": "calls",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "shadow_MESH/mysqlHoneypot.js",
+      "source_location": "L227",
+      "weight": 1.0
+    },
+    {
+      "source": "mysqlhoneypot_mysqlhoneypot_lograwdata",
+      "target": "gemini_localthreatanalyzer_classifythreat",
+      "relation": "calls",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "shadow_MESH/mysqlHoneypot.js",
+      "source_location": "L229",
+      "weight": 1.0
+    },
+    {
+      "source": "mysqlhoneypot_mysqlhoneypot_lograwdata",
+      "target": "firebase_firebaselogger_updateattacktype",
+      "relation": "calls",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "shadow_MESH/mysqlHoneypot.js",
+      "source_location": "L230",
+      "weight": 1.0
+    },
+    {
+      "source": "index_shadowmesh_start",
+      "target": "portmanager_portmanager_ensureportsavailable",
+      "relation": "calls",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "shadow_MESH/index.js",
+      "source_location": "L26",
+      "weight": 1.0
+    },
+    {
+      "source": "honeypot_sshhoneypot_handleauthentication",
+      "target": "firebase_firebaselogger_savelog",
+      "relation": "calls",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "shadow_MESH/honeypot.js",
+      "source_location": "L98",
+      "weight": 1.0
+    },
+    {
+      "source": "honeypot_sshhoneypot_handleauthentication",
+      "target": "gemini_localthreatanalyzer_classifythreat",
+      "relation": "calls",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "shadow_MESH/honeypot.js",
+      "source_location": "L102",
+      "weight": 1.0
+    },
+    {
+      "source": "honeypot_sshhoneypot_handleauthentication",
+      "target": "firebase_firebaselogger_updateattacktype",
+      "relation": "calls",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "shadow_MESH/honeypot.js",
+      "source_location": "L103",
+      "weight": 1.0
+    },
+    {
+      "source": "honeypot_sshhoneypot_handleauthentication",
+      "target": "telegram_telegramalerter_shouldalert",
+      "relation": "calls",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "shadow_MESH/honeypot.js",
+      "source_location": "L106",
+      "weight": 1.0
+    },
+    {
+      "source": "honeypot_sshhoneypot_handleauthentication",
+      "target": "telegram_telegramalerter_sendalert",
+      "relation": "calls",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "shadow_MESH/honeypot.js",
+      "source_location": "L107",
+      "weight": 1.0
+    },
+    {
+      "source": "honeypot_sshhoneypot_handlesuccessfullogin",
+      "target": "telegram_telegramalerter_sendalert",
+      "relation": "calls",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "shadow_MESH/honeypot.js",
+      "source_location": "L129",
+      "weight": 1.0
+    },
+    {
+      "source": "honeypot_sshhoneypot_logactivity",
+      "target": "firebase_firebaselogger_getattemptcount",
+      "relation": "calls",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "shadow_MESH/honeypot.js",
+      "source_location": "L245",
+      "weight": 1.0
+    },
+    {
+      "source": "honeypot_sshhoneypot_logactivity",
+      "target": "firebase_firebaselogger_savelog",
+      "relation": "calls",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "shadow_MESH/honeypot.js",
+      "source_location": "L251",
+      "weight": 1.0
+    },
+    {
+      "source": "honeypot_sshhoneypot_logactivity",
+      "target": "gemini_localthreatanalyzer_classifythreat",
+      "relation": "calls",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "shadow_MESH/honeypot.js",
+      "source_location": "L253",
+      "weight": 1.0
+    },
+    {
+      "source": "honeypot_sshhoneypot_logactivity",
+      "target": "firebase_firebaselogger_updateattacktype",
+      "relation": "calls",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "shadow_MESH/honeypot.js",
+      "source_location": "L254",
+      "weight": 1.0
+    },
+    {
+      "source": "honeypot_sshhoneypot_logactivity",
+      "target": "telegram_telegramalerter_sendalert",
+      "relation": "calls",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "shadow_MESH/honeypot.js",
+      "source_location": "L258",
+      "weight": 1.0
+    },
+    {
+      "source": "generalhoneypot_generalhoneypot_handleportdata",
+      "target": "firebase_firebaselogger_savelog",
+      "relation": "calls",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "shadow_MESH/generalHoneypot.js",
+      "source_location": "L122",
+      "weight": 1.0
+    },
+    {
+      "source": "generalhoneypot_generalhoneypot_handleportdata",
+      "target": "gemini_localthreatanalyzer_classifythreat",
+      "relation": "calls",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "shadow_MESH/generalHoneypot.js",
+      "source_location": "L124",
+      "weight": 1.0
+    },
+    {
+      "source": "generalhoneypot_generalhoneypot_handleportdata",
+      "target": "firebase_firebaselogger_updateattacktype",
+      "relation": "calls",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "shadow_MESH/generalHoneypot.js",
+      "source_location": "L125",
+      "weight": 1.0
+    },
+    {
+      "source": "generalhoneypot_generalhoneypot_handleportdata",
+      "target": "telegram_telegramalerter_shouldalert",
+      "relation": "calls",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "shadow_MESH/generalHoneypot.js",
+      "source_location": "L128",
+      "weight": 1.0
+    },
+    {
+      "source": "generalhoneypot_generalhoneypot_handleportdata",
+      "target": "telegram_telegramalerter_sendalert",
+      "relation": "calls",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "shadow_MESH/generalHoneypot.js",
+      "source_location": "L129",
+      "weight": 1.0
+    },
+    {
+      "source": "generalhoneypot_generalhoneypot_logfinaldata",
+      "target": "firebase_firebaselogger_getattemptcount",
+      "relation": "calls",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "shadow_MESH/generalHoneypot.js",
+      "source_location": "L289",
+      "weight": 1.0
+    },
+    {
+      "source": "generalhoneypot_generalhoneypot_logfinaldata",
+      "target": "firebase_firebaselogger_savelog",
+      "relation": "calls",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "shadow_MESH/generalHoneypot.js",
+      "source_location": "L295",
+      "weight": 1.0
+    },
+    {
+      "source": "generalhoneypot_generalhoneypot_logfinaldata",
+      "target": "gemini_localthreatanalyzer_classifythreat",
+      "relation": "calls",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "shadow_MESH/generalHoneypot.js",
+      "source_location": "L297",
+      "weight": 1.0
+    },
+    {
+      "source": "generalhoneypot_generalhoneypot_logfinaldata",
+      "target": "firebase_firebaselogger_updateattacktype",
+      "relation": "calls",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "shadow_MESH/generalHoneypot.js",
+      "source_location": "L298",
+      "weight": 1.0
+    }
+  ],
+  "input_tokens": 0,
+  "output_tokens": 0
+}
